@@ -236,7 +236,7 @@ dml_irm_obj$fit()
 dml_irm_obj$summary()
 #> Estimates and significance testing of the effect of target variables
 #>   Estimate. Std. Error t value Pr(>|t|)  
-#> d    0.6658     0.2866   2.323   0.0202 *
+#> d    0.6669     0.2866   2.326     0.02 *
 #> ---
 #> Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 #> 

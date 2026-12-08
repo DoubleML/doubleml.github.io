@@ -429,7 +429,7 @@ dml_pliv_obj$fit()
 dml_pliv_obj$summary()
 #> Estimates and significance testing of the effect of target variables
 #>   Estimate. Std. Error t value Pr(>|t|)    
-#> d    0.9708     0.1037   9.363   <2e-16 ***
+#> d    0.9660     0.1038   9.308   <2e-16 ***
 #> ---
 #> Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 #> 
