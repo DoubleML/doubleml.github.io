@@ -17,7 +17,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/DoubleML/doubleml-for-r/blob/1.0.X/inst/CITATION)
+[`inst/CITATION`](https://github.com/DoubleML/doubleml-for-r/blob/1.0.3/inst/CITATION)
 
 Bach P, Kurz MS, Chernozhukov V, Spindler M, Klaassen S (2024).
 “DoubleML: An Object-Oriented Implementation of Double Machine Learning

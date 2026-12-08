@@ -381,7 +381,7 @@ dml_plr_obj$fit()
 dml_plr_obj$summary()
 #> Estimates and significance testing of the effect of target variables
 #>   Estimate. Std. Error t value Pr(>|t|)    
-#> d   0.49087    0.03768   13.03   <2e-16 ***
+#> d   0.49142    0.03768   13.04   <2e-16 ***
 #> ---
 #> Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 #> 

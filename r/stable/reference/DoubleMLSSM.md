@@ -435,7 +435,7 @@ print(dml_ssm)
 #> ------------------ Fit summary       ------------------
 #>  Estimates and significance testing of the effect of target variables
 #>   Estimate. Std. Error t value Pr(>|t|)    
-#> d   1.06907    0.05863   18.23   <2e-16 ***
+#> d   1.06933    0.05862   18.24   <2e-16 ***
 #> ---
 #> Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 #> 
